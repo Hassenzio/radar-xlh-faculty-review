@@ -106,26 +106,26 @@ const ECM_QUIZ_DATA = [
   },
   {
     "num": 5,
-    "text": "Quale coppia di variazioni enzimatiche contribuisce al calcitriolo inappropriatamente basso in presenza di eccesso di FGF23?",
+    "text": "In presenza di un eccesso di FGF23, quale variazione dei metaboliti si osserva tipicamente?",
     "options": [
       {
         "letter": "A",
-        "text": "CYP27B1 e CYP24A1 aumentano entrambe",
+        "text": "La 1,25(OH)2 vitamina D aumenta e la fosfatemia si normalizza",
         "correct": false
       },
       {
         "letter": "B",
-        "text": "CYP27B1 aumenta e CYP24A1 diminuisce",
+        "text": "La 1,25(OH)2 vitamina D aumenta e si riduce la perdita renale di fosfato",
         "correct": false
       },
       {
         "letter": "C",
-        "text": "CYP27B1 e CYP24A1 diminuiscono entrambe",
+        "text": "Aumenta la sintesi di 1,25(OH)2 vitamina D con ipercalcemia",
         "correct": false
       },
       {
         "letter": "D",
-        "text": "CYP27B1 diminuisce e CYP24A1 aumenta",
+        "text": "La 1,25(OH)2 vitamina D diminuisce (o risulta inappropriatamente bassa) e si riduce il fosfato sierico",
         "correct": true
       }
     ]
@@ -522,7 +522,7 @@ const ECM_QUIZ_DATA = [
   },
   {
     "num": 21,
-    "text": "Quale esempio richiama Arcidiacono come causa acquisita nel gruppo delle condizioni associate a eccesso di FGF23?",
+    "text": "Quale condizione rappresenta una causa acquisita di ipofosfatemia FGF23-mediata con meccanismo fisiopatologico simile all’XLH?",
     "options": [
       {
         "letter": "A",

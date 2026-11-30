@@ -201,23 +201,21 @@ const MODULES_DATA = [
     "units": [
       {
         "id": "05:01:00",
-        "title": "Genetica ed Ereditarietà X-Linked Dominante",
-        "authors": "Francesco Gallo",
-        "type": "Video Lezione",
-        "formatClass": "format-video",
-        "hasRealContent": true,
-        "embedUrl": "https://player.vimeo.com/video/1249661528?h=def6abceb0",
-        "embedHtml": '<div class="vimeo-embed-wrapper"><iframe src="https://player.vimeo.com/video/1249661528?h=def6abceb0&autoplay=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="0501 Gallo"></iframe></div>'
-      },
-      {
-        "id": "05:02:00",
         "title": "Family Mapping Challenge",
         "authors": "Francesco Gallo",
         "type": "Video Lezione",
         "formatClass": "format-video",
         "hasRealContent": true,
         "embedUrl": "https://player.vimeo.com/video/1249661531?h=8edb037739",
-        "embedHtml": '<div class="vimeo-embed-wrapper"><iframe src="https://player.vimeo.com/video/1249661531?h=8edb037739&autoplay=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="0502 Gallo"></iframe></div>'
+        "embedHtml": '<div class="vimeo-embed-wrapper"><iframe src="https://player.vimeo.com/video/1249661531?h=8edb037739&autoplay=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="0501 Gallo"></iframe></div>'
+      },
+      {
+        "id": "05:02:00",
+        "title": "Infografica Mappatura Familiare",
+        "authors": "Francesco Gallo",
+        "type": "Infografica",
+        "formatClass": "format-interactive",
+        "hasRealContent": false
       },
       {
         "id": "05:03:00",
