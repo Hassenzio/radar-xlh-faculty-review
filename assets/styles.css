@@ -1205,7 +1205,7 @@ img {
 
 @media (min-width: 860px) {
   .faculty-grid-wide {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1217,6 +1217,8 @@ img {
   display: flex;
   align-items: center;
   gap: 1.25rem;
+  min-width: 0;
+  height: 100%;
   transition: all 0.2s ease;
 }
 
@@ -1269,12 +1271,11 @@ img {
 }
 
 .faculty-role-affiliation {
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   color: var(--text-secondary);
-  line-height: 1.35;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.45;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 /* ══════════════════ SEZIONE AUTONOMA 2: RAZIONALE & OBIETTIVI ══════════════════ */
