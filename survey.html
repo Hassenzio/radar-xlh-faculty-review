@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Interattiva · RADAR XLH</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/survey.css?v=1.2">
+</head>
+<body>
+  <div class="survey-shell">
+    <!-- Top Bar Compatta -->
+    <header class="sv-topbar" role="banner">
+      <div class="sv-brand">
+        <img src="assets/img/logo.png" alt="Logo RADAR XLH" class="sv-brand-logo">
+        <div class="sv-brand-meta">
+          <span class="sv-brand-code" id="svBrandCode">SURVEY RADAR XLH</span>
+          <span class="sv-brand-title" id="svBrandTitle">Caricamento...</span>
+        </div>
+      </div>
+
+      <div class="sv-topbar-right">
+        <a href="./index.html" class="sv-btn-return" id="svReturnBtn">
+          ← Torna al modulo
+        </a>
+      </div>
+    </header>
+
+    <!-- Progress Rail & Quick Stepper -->
+    <div class="sv-progress-bar-wrap is-hidden" id="svProgressWrap">
+      <div class="sv-progress-meta">
+        <span class="sv-step-pill" id="svStepPill">Domanda 01 di 12</span>
+        <span class="sv-section-crumb" id="svSectionCrumb"></span>
+      </div>
+      <div class="sv-dots-nav" id="svDotsNav" aria-label="Navigazione rapida domande"></div>
+    </div>
+
+    <div class="sv-linear-track" aria-hidden="true">
+      <div class="sv-linear-fill" id="svLinearFill" style="width: 0%;"></div>
+    </div>
+
+    <!-- Main Convergent Viewport Stage -->
+    <main class="sv-stage-viewport" role="main">
+      <section class="sv-card" id="svCard" aria-live="polite">
+        <!-- Renderizzato dinamicamente da survey-engine.js -->
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/surveys-data.js?v=1.0"></script>
+  <script src="assets/survey-engine.js?v=1.1"></script>
+</body>
+</html>

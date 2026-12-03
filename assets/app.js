@@ -40,7 +40,12 @@ const MODULES_DATA = [
         "authors": "Danilo Fintini",
         "type": "Survey Baseline",
         "formatClass": "format-survey",
-        "hasRealContent": false
+        "hasRealContent": true,
+        "externalToolOnly": true,
+        "externalTool": {
+          "label": "Avvia Survey Baseline",
+          "url": "./survey.html?survey=0103"
+        }
       }
     ]
   },
@@ -137,7 +142,12 @@ const MODULES_DATA = [
         "authors": "Anna Grandone / Gemma Marcucci",
         "type": "Sharing Experience / Survey",
         "formatClass": "format-survey",
-        "hasRealContent": false
+        "hasRealContent": true,
+        "externalToolOnly": true,
+        "externalTool": {
+          "label": "Avvia Survey Intermedia",
+          "url": "./survey.html?survey=0304"
+        }
       }
     ]
   },
@@ -302,7 +312,12 @@ const MODULES_DATA = [
         "authors": "Sabrina Corbetta",
         "type": "Survey Finale",
         "formatClass": "format-survey",
-        "hasRealContent": false
+        "hasRealContent": true,
+        "externalToolOnly": true,
+        "externalTool": {
+          "label": "Avvia Survey Finale",
+          "url": "./survey.html?survey=0704"
+        }
       }
     ]
   }
@@ -385,9 +400,9 @@ function buildExternalToolHref(unit, moduleId) {
     const returnUrl = new URL(window.location.href.split('#')[0].split('?')[0]);
     returnUrl.searchParams.set('module', String(moduleId));
     if (unit.id) returnUrl.searchParams.set('unit', unit.id);
-    returnUrl.hash = 'stageViewer';
+    returnUrl.hash = 'tappeFormative';
 
-    const target = new URL(baseToolUrl);
+    const target = new URL(baseToolUrl, window.location.href);
     target.searchParams.set('from', unit.id || String(moduleId));
     target.searchParams.set('returnTo', returnUrl.toString());
     return target.toString();
@@ -417,11 +432,11 @@ document.addEventListener('DOMContentLoaded', () => {
   initEcmQuizViewer();
 
   if (requestedModule && getModuleById(requestedModule)) {
-    const viewer = document.getElementById('stageViewer');
-    if (viewer) {
+    const targetSection = document.getElementById(window.location.hash === '#tappeFormative' ? 'tappeFormative' : 'stageViewer');
+    if (targetSection) {
       requestAnimationFrame(() => {
         const yOffset = -90;
-        const y = viewer.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        const y = targetSection.getBoundingClientRect().top + window.pageYOffset + yOffset;
         window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
       });
     }
