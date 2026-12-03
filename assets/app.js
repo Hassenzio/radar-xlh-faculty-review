@@ -173,6 +173,18 @@ const MODULES_DATA = [
         "embedHtml": '<div class="vimeo-embed-wrapper"><iframe src="https://player.vimeo.com/video/1250332604?h=e581daa712&autoplay=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="0401 Grassia"></iframe></div>'
       },
       {
+        "id": "04:01:01",
+        "displayCode": "4.01.01",
+        "title": "XLH Approfondimento Odontoiatrico",
+        "authors": "Vincenzo Grassia",
+        "type": "Video Lezione",
+        "formatClass": "format-video",
+        "bonusTag": "Bonus · Esclusivo Odontoiatri",
+        "hasRealContent": true,
+        "embedUrl": "https://player.vimeo.com/video/1252338118?h=9544d292e1",
+        "embedHtml": '<div class="vimeo-embed-wrapper"><iframe src="https://player.vimeo.com/video/1252338118?h=9544d292e1&title=0&byline=0&portrait=0&autoplay=1&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="0401 Grassia Approfondimento"></iframe></div>'
+      },
+      {
         "id": "04:02:00",
         "title": "Ruolo di Ortopedico e Fisiatra",
         "authors": "Maurizio Scorianz",
@@ -575,9 +587,10 @@ function renderModuleViewer(id) {
         return `
           <div class="unit-card ${isReady ? "is-ready" : ""}">
             <div class="unit-card-top">
-              <span class="unit-chapter-badge">Par. ${unit.id.substring(0, 5)}</span>
+              <span class="unit-chapter-badge">Par. ${unit.displayCode || unit.id.substring(0, 5)}</span>
               <span class="format-badge ${unit.formatClass}">${unit.type}</span>
             </div>
+            ${unit.bonusTag ? `<div class="unit-bonus-pill">★ ${escapeHtml(unit.bonusTag)}</div>` : ""}
             
             <div class="unit-card-title" title="${escapeHtml(unit.title)}">${formatTitleNoBreak(unit.title)}</div>
             
@@ -685,8 +698,8 @@ function openContentModal(unitId, moduleId) {
   const btnExternal = document.getElementById("btnFullscreenExternal");
   const btnExternalTool = document.getElementById("btnModalExternalTool");
 
-  modalCode.textContent = unit.id;
-  modalTitle.innerHTML = `Paragrafo ${unit.id.substring(0, 5)} — ${formatTitleNoBreak(unit.title)}`;
+  modalCode.textContent = unit.displayCode || unit.id;
+  modalTitle.innerHTML = `Paragrafo ${unit.displayCode || unit.id.substring(0, 5)} — ${formatTitleNoBreak(unit.title)}${unit.bonusTag ? ` <span class="unit-bonus-pill" style="margin-left:8px;vertical-align:middle;">★ ${escapeHtml(unit.bonusTag)}</span>` : ""}`;
   modalAuthor.textContent = unit.authors;
   modalType.textContent = unit.type;
   modalModule.innerHTML = `${moduleData.code} · ${formatTitleNoBreak(moduleData.title)}`;
