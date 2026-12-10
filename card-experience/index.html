@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RADAR XLH · Oltre la fine della crescita</title>
+  <meta name="description" content="Caso clinico interattivo RADAR XLH: Oltre la fine della crescita — Card Experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- Fondale decorativo ufficiale RADAR XLH integrato con trasparenza calibrata -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-fondale"></div>
+    <div class="ambient-glow ambient-glow--blue"></div>
+    <div class="ambient-glow ambient-glow--orange"></div>
+  </div>
+
+  <!-- Live region per annunci accessibili (screen reader) -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Header RADAR XLH -->
+  <header class="app-header">
+    <div class="header-ribbon-bars" aria-hidden="true">
+      <span class="ribbon-bar ribbon-bar--blue"></span>
+      <span class="ribbon-bar ribbon-bar--orange"></span>
+    </div>
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <div class="brand-logo-wrap">
+          <img src="./assets/img/logo.png" alt="Logo RADAR XLH" class="brand-logo" width="46" height="46" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-kicker">RADAR <span>XLH</span></span>
+          <span class="brand-title">Oltre la fine della crescita</span>
+        </div>
+      </div>
+
+      <div class="header-actions" id="header-actions"></div>
+    </div>
+  </header>
+
+  <!-- Banner fallback storage (solo se localStorage non disponibile) -->
+  <div id="storage-fallback-banner" class="fallback-banner" role="status" hidden>
+    <div class="container fallback-banner-inner">
+      <span class="fallback-dot" aria-hidden="true"></span>
+      <span>Il percorso resta disponibile in questa scheda.</span>
+    </div>
+  </div>
+
+  <!-- Plancia di Stato: Obiettivi del caso · Imprevisti · Vantaggi (zero sigle criptiche) -->
+  <section id="status-bar-section" class="status-bar-shell" aria-label="Stato del percorso clinico" hidden>
+    <div class="container">
+      <div class="status-bar" id="status-bar"></div>
+    </div>
+  </section>
+
+  <!-- Area principale -->
+  <main id="app-main" class="app-main">
+    <div class="container" id="app-root">
+      <div class="loading-fallback" id="loading-fallback">
+        <p>Caricamento di Card Experience…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer essenziale -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <span><strong>RADAR XLH</strong> · Oltre la fine della crescita</span>
+      <span>Attività formativa interattiva · Nessuna prescrizione o tracciamento esterno</span>
+    </div>
+  </footer>
+
+  <!-- Dialog Drawer: Dati emersi (mobile) -->
+  <dialog id="drawer-dossier" class="app-dialog" aria-labelledby="drawer-dossier-title">
+    <div class="dialog-header">
+      <h2 id="drawer-dossier-title">Card Experience · Dati emersi</h2>
+      <button type="button" class="btn-icon" data-close-dialog="drawer-dossier" aria-label="Chiudi dati emersi">✕</button>
+    </div>
+    <div class="dialog-body" id="drawer-dossier-body"></div>
+  </dialog>
+
+  <!-- Dialog Drawer: Vantaggi (mobile) -->
+  <dialog id="drawer-advantages" class="app-dialog" aria-labelledby="drawer-advantages-title">
+    <div class="dialog-header">
+      <h2 id="drawer-advantages-title">Vantaggi · Card Experience</h2>
+      <button type="button" class="btn-icon" data-close-dialog="drawer-advantages" aria-label="Chiudi vantaggi">✕</button>
+    </div>
+    <div class="dialog-body" id="drawer-advantages-body"></div>
+  </dialog>
+
+  <!-- Dialog: Mini-glossario on demand -->
+  <dialog id="dialog-glossary" class="app-dialog" aria-labelledby="dialog-glossary-title">
+    <div class="dialog-header">
+      <h2 id="dialog-glossary-title">Mini-glossario del caso</h2>
+      <button type="button" class="btn-icon" data-close-dialog="dialog-glossary" aria-label="Chiudi glossario">✕</button>
+    </div>
+    <div class="dialog-body" id="dialog-glossary-body"></div>
+  </dialog>
+
+  <!-- Dialog: Conferma Ricomincia -->
+  <dialog id="dialog-reset" class="app-dialog app-dialog--sm" aria-labelledby="dialog-reset-title">
+    <div class="dialog-header">
+      <h2 id="dialog-reset-title">Ricomincia il caso</h2>
+      <button type="button" class="btn-icon" data-close-dialog="dialog-reset" aria-label="Annulla">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-copy">Vuoi azzerare la sessione corrente di Card Experience e ripartire dall’avvio del caso? Le scelte registrate in questa sessione verranno rimosse.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" data-close-dialog="dialog-reset">Annulla</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-reset">Conferma e ricomincia</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

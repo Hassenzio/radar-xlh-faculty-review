@@ -302,11 +302,17 @@ const MODULES_DATA = [
     "units": [
       {
         "id": "07:01:00",
-        "title": "Dal Bambino all'Adulto in Età Avanzata",
+        "title": "CARD EXPERIENCE",
+        "subtitle": "Oltre la fine della crescita",
         "authors": "Sabrina Corbetta",
-        "type": "Video-Case Simulato",
+        "type": "Card Experience",
         "formatClass": "format-interactive",
-        "hasRealContent": false
+        "hasRealContent": true,
+        "externalToolOnly": true,
+        "externalTool": {
+          "label": "Entra nel tool",
+          "url": "./card-experience/index.html"
+        }
       },
       {
         "id": "07:02:00",
@@ -593,6 +599,7 @@ function renderModuleViewer(id) {
             ${unit.bonusTag ? `<div class="unit-bonus-pill">★ ${escapeHtml(unit.bonusTag)}</div>` : ""}
             
             <div class="unit-card-title" title="${escapeHtml(unit.title)}">${formatTitleNoBreak(unit.title)}</div>
+            ${unit.subtitle ? `<div class="unit-card-subtitle" title="${escapeHtml(unit.subtitle)}">${formatTitleNoBreak(unit.subtitle)}</div>` : ""}
             
             <div class="unit-card-author" title="${escapeHtml(unit.authors)}">
               Docente: ${unit.authors}

@@ -2195,3 +2195,13 @@ img {
   color: var(--text-muted);
   font-size: 0.9375rem;
 }
+
+/* Sottotitolo opzionale per card unità (es. 07:01:00 CARD EXPERIENCE) */
+.unit-card-subtitle {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--blue-radar, #0E8AC8);
+  margin-top: -6px;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
