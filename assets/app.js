@@ -233,19 +233,13 @@ const MODULES_DATA = [
       },
       {
         "id": "05:02:00",
-        "title": "Infografica Mappatura Familiare",
+        "title": "Mappatura Familiare",
         "authors": "Francesco Gallo",
-        "type": "Infografica",
-        "formatClass": "format-interactive",
-        "hasRealContent": false
-      },
-      {
-        "id": "05:03:00",
-        "title": "Family Screening",
-        "authors": "Francesco Gallo",
-        "type": "Survey",
-        "formatClass": "format-survey",
-        "hasRealContent": false
+        "type": "Contenuto Multimediale",
+        "formatClass": "format-flipbook",
+        "hasRealContent": true,
+        "embedUrl": "https://heyzine.com/flip-book/046a37ed44.html",
+        "embedHtml": '<iframe allowfullscreen allow="autoplay; fullscreen; clipboard-write" scrolling="no" style="width: 100%; height: 100%; min-height: 76vh; border: none; display: block;" src="https://heyzine.com/flip-book/046a37ed44.html"></iframe>'
       }
     ]
   },
